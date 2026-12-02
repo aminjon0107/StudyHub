@@ -1,22 +1,24 @@
-# StudyHub
+# StudyHub Premium
 
-StudyHub — kurslarni ko‘rish va qidirish uchun yaratilgan oddiy ta’lim platformasi frontend loyihasi.
+Premium dizayndagi ta’lim platformasi frontend loyihasi.
 
 ## Ishga tushirish
-1. `index.html` faylini brauzerda oching.
-2. Kurslarni qidirish maydonidan foydalaning.
-3. **Kursni tanlash** tugmasini bosib ko‘ring.
+`index.html` faylini brauzerda oching.
 
 ## Texnologiyalar
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 
 ## Imkoniyatlar
+- Mobil qurilmalarga mos premium dizayn
 - 6 ta namunaviy kurs
-- Kurslarni nomi yoki tavsifi bo‘yicha qidirish
-- Kurs tanlash tugmasi
-- Telefon va kompyuterga mos dizayn
+- Kurslarni kategoriya bo‘yicha filtrlash
+- Kurs qidiruvi
+- Kurs tanlash xabari
+- Mobil navigatsiya
 
-## Keyingi rivojlantirish
-Backend, foydalanuvchi ro‘yxatdan o‘tishi va ma’lumotlar bazasini keyinroq qo‘shish mumkin.
+## GitHub Pages
+Repository Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+
+Eslatma: bu hozircha frontend demo. Haqiqiy akkauntlar va kursga yozilish uchun backend hamda ma’lumotlar bazasi kerak bo‘ladi.
