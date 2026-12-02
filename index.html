@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub — O‘rganishni boshlang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">StudyHub<span>.</span></a>
+    <nav><a href="#courses">Kurslar</a><a href="#about">Biz haqimizda</a></nav>
+    <a class="btn small" href="#courses">Kurslarni ko‘rish</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BILIM — KELAJAKKA YO‘L</p>
+        <h1>Yangi ko‘nikmalarni <span>bugun</span> boshlang.</h1>
+        <p class="lead">Dasturlash, dizayn va ingliz tilini o‘zingizga qulay tezlikda o‘rganing.</p>
+        <a class="btn" href="#courses">Kurslarni tanlash</a>
+      </div>
+      <div class="hero-card">
+        <div class="orb">✦</div>
+        <p class="card-label">Haftalik maqsad</p>
+        <h2>5 soat</h2>
+        <div class="progress"><span></span></div>
+        <p class="muted">Kichik qadamlar katta natija beradi.</p>
+      </div>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">O‘ZINGIZGA MOSINI TANLANG</p><h2>Ommabop kurslar</h2></div>
+        <input id="search" type="search" placeholder="Kurs qidirish..." aria-label="Kurs qidirish">
+      </div>
+      <div id="course-list" class="course-grid"></div>
+      <p id="empty" class="empty" hidden>Kurs topilmadi. Boshqa so‘z bilan qidiring.</p>
+    </section>
+
+    <section id="about" class="about">
+      <div><p class="eyebrow">STUDYHUB HAQIDA</p><h2>O‘rganish uchun qulay joy.</h2></div>
+      <p>StudyHub — ta’lim platformasi uchun namunaviy frontend loyiha. Kurslarni ko‘rish, qidirish va tanlash imkoniyati mavjud. Keyinchalik unga ro‘yxatdan o‘tish va backend qo‘shish mumkin.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 StudyHub. O‘rganishdan to‘xtamang.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
